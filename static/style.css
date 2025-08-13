@@ -1,0 +1,45 @@
+body {
+     font-family: 'Segoe UI', sans-serif;
+     padding-top: 70px;
+ }
+ .hero {
+     height: 50vh;
+     background: linear-gradient(to bottom right, #007bff, #0056b3);
+     
+ }
+ .section-title {
+     font-weight: bold;
+     margin-bottom: 20px;
+     position: relative;
+ }
+ .section-title::after {
+     content: '';
+     display: block;
+     width: 60px;
+     height: 3px;
+     background: #007bff;
+     margin: 8px auto 0;
+ }
+ .skill-card, .project-card {
+     background: white;
+     padding: 20px;
+     border-radius: 8px;
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+ }
+ .skill-card:hover, .project-card:hover {
+     transform: translateY(-5px);
+     box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+ }
+ 
+ .contact-section {
+     background: #f8f9fa;
+     min-height: 100vh;
+     padding-top: 90px; /* Adjust for navbar */
+ }
+ .contact-section .card {
+     border-radius: 10px;
+ }
+ .contact-section .btn {
+     font-size: 1.1rem;
+ }
+ 
